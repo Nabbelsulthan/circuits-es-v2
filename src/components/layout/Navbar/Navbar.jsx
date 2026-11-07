@@ -58,6 +58,15 @@ const navItems = [
             },
 
             // {
+            //     icon: "💻",
+            //     title: "IT Solutions",
+            //     subtitle: "Websites • Apps • Custom Software",
+            //     path: "/solutions/it-solutions",
+            // },
+
+
+
+            // {
             //     icon: "🖥",
             //     title: "SCADA Systems",
             //     subtitle: "Monitoring • Analytics",

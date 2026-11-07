@@ -54,17 +54,14 @@ import "./components/styles/cards.css";
 import "./components/styles/animations.css";
 import "./components/styles/utilities.css";
 
-// import IndependenceSplash
-//     from "./components/effects/IndependenceSplash/IndependenceSplash";
 
-// import OnamSplash from "./components/effects/IndependenceSplash/OnamSplash";
 
-// import EidMiladSplash from "./components/effects/IndependenceSplash/EidMiladSplash";
+import DiwaliSplash from "./components/effects/IndependenceSplash/DiwaliSplash";
 
 
 function App() {
 
-  const [showSplash, setShowSplash] = useState(false);
+    const [showSplash, setShowSplash] = useState(true);
 
 
     useEffect(() => {
@@ -82,18 +79,13 @@ function App() {
     return (
         <>
 
-            {/* =================================================
-                ONAM  SPLASH
-            ================================================= */}
+  
 
-            {/* {showSplash && (
-
-                <EidMiladSplash
+            {showSplash && (
+                <DiwaliSplash
                     onComplete={() => setShowSplash(false)}
                 />
-
-            )} */}
-
+            )}
 
             {/* =================================================
                 MAIN WEBSITE

@@ -1,0 +1,1468 @@
+/* =========================================================
+   DIWALI SPLASH — MAIN
+   ========================================================= */
+
+.diwali-splash,
+.diwali-splash * {
+    box-sizing: border-box;
+}
+
+.diwali-splash {
+
+    position: fixed;
+    inset: 0;
+
+    z-index: 99999;
+
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 50% 43%,
+            rgba(153, 94, 30, 0.19),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #100b12 0%,
+            #21120f 48%,
+            #100b10 100%
+        );
+
+    animation: diwaliFadeIn 0.8s ease-out both;
+
+}
+
+
+/* =========================================================
+   CLOSING ANIMATION
+   ========================================================= */
+
+.diwali-splash.is-closing {
+
+    animation:
+        diwaliFadeOut
+        0.6s
+        cubic-bezier(0.65, 0, 0.35, 1)
+        forwards;
+
+}
+
+
+/* =========================================================
+   BACKGROUND GLOW
+   ========================================================= */
+
+.diwali-glow {
+
+    position: absolute;
+
+    width: min(75vw, 800px);
+    height: min(75vw, 800px);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 174, 54, 0.17) 0%,
+            rgba(255, 135, 32, 0.07) 35%,
+            transparent 70%
+        );
+
+    filter: blur(15px);
+
+    pointer-events: none;
+
+    animation:
+        diwaliGlowPulse
+        5s
+        ease-in-out
+        infinite;
+
+}
+
+
+.diwali-glow-secondary {
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    bottom: -150px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(235, 147, 43, 0.2),
+            transparent 70%
+        );
+
+    filter: blur(25px);
+
+}
+
+
+/* =========================================================
+   RANGOLI
+   ========================================================= */
+
+.diwali-rangoli {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: min(85vw, 680px);
+    aspect-ratio: 1;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    opacity: 0.12;
+
+    pointer-events: none;
+
+    animation:
+        rangoliRotate
+        90s
+        linear
+        infinite;
+
+}
+
+
+.rangoli-ring {
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 50%;
+
+}
+
+
+.rangoli-one {
+
+    inset: 0;
+
+    border: 1px solid #e8bd68;
+
+    background:
+        repeating-conic-gradient(
+            from 0deg,
+            transparent 0deg 8deg,
+            rgba(238, 188, 94, 0.6) 8.2deg 8.6deg,
+            transparent 8.8deg 15deg
+        );
+
+}
+
+
+.rangoli-two {
+
+    inset: 8%;
+
+    border: 2px dashed #e8bd68;
+
+}
+
+
+.rangoli-three {
+
+    inset: 17%;
+
+    border: 1px solid #e8bd68;
+
+    background:
+        repeating-conic-gradient(
+            from 0deg,
+            rgba(231, 175, 74, 0.4) 0deg 2deg,
+            transparent 2deg 30deg
+        );
+
+}
+
+
+.rangoli-four {
+
+    inset: 26%;
+
+    border: 2px dotted #e8bd68;
+
+}
+
+
+.rangoli-center {
+
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    color: #e8bd68;
+
+    font-size: 2rem;
+
+}
+
+
+/* =========================================================
+   FLOATING PARTICLES
+   ========================================================= */
+
+.diwali-particles {
+
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+
+}
+
+
+.diwali-particles span {
+
+    position: absolute;
+
+    color: #f5c66c;
+
+    opacity: 0;
+
+    text-shadow:
+        0 0 12px rgba(255, 185, 72, 0.8);
+
+    animation:
+        diwaliParticle
+        5s
+        ease-in-out
+        infinite;
+
+}
+
+
+.diwali-particles span:nth-child(1) {
+    top: 15%;
+    left: 15%;
+    font-size: 1.2rem;
+    animation-delay: 0.2s;
+}
+
+.diwali-particles span:nth-child(2) {
+    top: 30%;
+    right: 18%;
+    animation-delay: 0.8s;
+}
+
+.diwali-particles span:nth-child(3) {
+    top: 55%;
+    left: 8%;
+    font-size: 1.3rem;
+    animation-delay: 1.3s;
+}
+
+.diwali-particles span:nth-child(4) {
+    bottom: 20%;
+    right: 12%;
+    font-size: 1.1rem;
+    animation-delay: 1.8s;
+}
+
+.diwali-particles span:nth-child(5) {
+    bottom: 15%;
+    left: 25%;
+    animation-delay: 2.4s;
+}
+
+.diwali-particles span:nth-child(6) {
+    top: 12%;
+    right: 32%;
+    font-size: 1.3rem;
+    animation-delay: 2.9s;
+}
+
+.diwali-particles span:nth-child(7) {
+    top: 65%;
+    right: 25%;
+    animation-delay: 3.4s;
+}
+
+.diwali-particles span:nth-child(8) {
+    top: 42%;
+    left: 20%;
+    animation-delay: 3.8s;
+}
+
+.diwali-particles span:nth-child(9) {
+    bottom: 30%;
+    left: 12%;
+    font-size: 1.2rem;
+    animation-delay: 4.2s;
+}
+
+.diwali-particles span:nth-child(10) {
+    top: 20%;
+    right: 10%;
+    animation-delay: 4.5s;
+}
+
+
+/* =========================================================
+   SIDE DIYAS
+   ========================================================= */
+
+.side-diya {
+
+    position: absolute;
+
+    bottom: 17%;
+
+    width: 65px;
+    height: 55px;
+
+    opacity: 0.65;
+
+    animation:
+        sideDiyaFloat
+        4s
+        ease-in-out
+        infinite;
+
+}
+
+
+.side-diya-left {
+    left: 9%;
+}
+
+.side-diya-right {
+    right: 9%;
+    animation-delay: 1.2s;
+}
+
+
+.side-flame {
+
+    position: absolute;
+
+    top: -24px;
+    left: 50%;
+
+    width: 15px;
+    height: 26px;
+
+    transform: translateX(-50%);
+
+    border-radius: 50% 50% 45% 45%;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 75%,
+            #fff8bf 0%,
+            #ffb52e 50%,
+            #e75b19 100%
+        );
+
+    box-shadow:
+        0 0 15px rgba(255, 174, 46, 0.65);
+
+    animation:
+        diyaFlame 1.2s ease-in-out infinite alternate;
+
+}
+
+
+.side-diya-bowl {
+
+    position: absolute;
+
+    bottom: 0;
+
+    width: 65px;
+    height: 30px;
+
+    border-radius: 0 0 50% 50%;
+
+    background:
+        linear-gradient(
+            180deg,
+            #e6aa47,
+            #9c501b
+        );
+
+    border-bottom: 3px solid #f4c66e;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.25);
+
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.diwali-content {
+
+    position: relative;
+
+    z-index: 5;
+
+    width: min(92%, 720px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 1.5rem 1rem;
+
+    animation:
+        diwaliContentIn
+        1.1s
+        cubic-bezier(0.22, 1, 0.36, 1)
+        both;
+
+}
+
+
+/* =========================================================
+   MAIN DIYA
+   ========================================================= */
+
+.diwali-main-diya {
+
+    position: relative;
+
+    width: 125px;
+    height: 120px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 0.8rem;
+
+    animation:
+        mainDiyaFloat
+        4s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* Diya glow */
+
+.diya-aura {
+
+    position: absolute;
+
+    width: 125px;
+    height: 125px;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(255, 178, 60, 0.32),
+            rgba(255, 140, 35, 0.09) 45%,
+            transparent 70%
+        );
+
+    filter: blur(8px);
+
+    animation:
+        diyaAuraPulse
+        2.5s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* Outer flame */
+
+.diya-flame {
+
+    position: absolute;
+
+    top: 0;
+
+    width: 36px;
+    height: 67px;
+
+    z-index: 3;
+
+    border-radius: 50% 50% 48% 48%;
+
+    transform: rotate(0deg);
+
+    background:
+        linear-gradient(
+            180deg,
+            #fff9cb 0%,
+            #ffd45b 40%,
+            #ff8a24 80%,
+            transparent 100%
+        );
+
+    clip-path:
+        polygon(
+            50% 0,
+            72% 28%,
+            100% 60%,
+            92% 83%,
+            75% 100%,
+            25% 100%,
+            8% 83%,
+            0 60%,
+            28% 28%
+        );
+
+    filter:
+        drop-shadow(
+            0 0 15px rgba(255, 176, 47, 0.85)
+        );
+
+    animation:
+        diyaFlame
+        1.2s
+        ease-in-out
+        infinite alternate;
+
+}
+
+
+/* Inner flame */
+
+.diya-inner-flame {
+
+    position: absolute;
+
+    bottom: 3px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 12px;
+    height: 32px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            180deg,
+            #ffffff,
+            #fff3a6 70%,
+            #ffc34c
+        );
+
+}
+
+
+/* Wick */
+
+.diya-wick {
+
+    position: absolute;
+
+    z-index: 4;
+
+    top: 54px;
+
+    width: 5px;
+    height: 14px;
+
+    border-radius: 4px;
+
+    background: #4b2512;
+
+}
+
+
+/* Diya bowl */
+
+.diya-bowl {
+
+    position: absolute;
+
+    bottom: 16px;
+
+    z-index: 2;
+
+    width: 105px;
+    height: 40px;
+
+    overflow: hidden;
+
+    border-radius: 0 0 55px 55px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f3c66e 0%,
+            #d28b32 45%,
+            #8e4319 100%
+        );
+
+    border-bottom: 3px solid #f6d28a;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.35),
+        0 0 18px rgba(236, 164, 57, 0.18);
+
+}
+
+
+.diya-oil {
+
+    position: absolute;
+
+    top: 0;
+    left: 10%;
+
+    width: 80%;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #fff0a6;
+
+    opacity: 0.8;
+
+}
+
+
+/* Diya base */
+
+.diya-base {
+
+    position: absolute;
+
+    bottom: 8px;
+
+    width: 72px;
+    height: 10px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #8c4519,
+            #edb85a,
+            #8c4519
+        );
+
+}
+
+
+/* =========================================================
+   LOGO
+   ========================================================= */
+
+.diwali-logo-wrap {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 0.9rem;
+
+}
+
+
+.diwali-logo {
+
+    width: min(230px, 55vw);
+
+    height: auto;
+
+    object-fit: contain;
+
+    filter:
+        brightness(0)
+        invert(1);
+
+    opacity: 0.96;
+
+    animation:
+        diwaliLogoReveal
+        1s
+        ease-out
+        0.25s
+        both;
+
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+.diwali-divider {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    width: min(270px, 60%);
+
+    margin-bottom: 1rem;
+
+}
+
+
+.diwali-divider span {
+
+    flex: 1;
+
+    height: 1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(235, 188, 103, 0.75)
+        );
+
+}
+
+
+.diwali-divider span:last-child {
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(235, 188, 103, 0.75),
+            transparent
+        );
+
+}
+
+
+.diwali-divider strong {
+
+    color: #f3c66f;
+
+    font-size: 0.8rem;
+
+}
+
+
+/* =========================================================
+   KICKER
+   ========================================================= */
+
+.diwali-kicker {
+
+    margin: 0 0 0.65rem;
+
+    color: rgba(255, 255, 255, 0.58);
+
+    font-size: 0.65rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.2em;
+
+    text-transform: uppercase;
+
+    animation:
+        diwaliTextReveal
+        0.8s
+        ease-out
+        0.4s
+        both;
+
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.diwali-title {
+
+    margin: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 0.1rem;
+
+    color: #ffffff;
+
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+
+    font-weight: 300;
+
+    line-height: 0.98;
+
+    letter-spacing: -0.045em;
+
+    animation:
+        diwaliTitleReveal
+        1s
+        cubic-bezier(0.22, 1, 0.36, 1)
+        0.5s
+        both;
+
+}
+
+
+.diwali-title strong {
+
+    display: block;
+
+    color: #f2c66e;
+
+    font-weight: 800;
+
+    letter-spacing: -0.055em;
+
+    text-shadow:
+        0 0 30px rgba(242, 198, 110, 0.22);
+
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.diwali-date {
+
+    margin: 1rem 0 0.85rem;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 0.7rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.28em;
+
+    animation:
+        diwaliTextReveal
+        0.8s
+        ease-out
+        0.75s
+        both;
+
+}
+
+
+/* =========================================================
+   QUOTE
+   ========================================================= */
+
+.diwali-quote {
+
+    max-width: 520px;
+
+    margin: 0 auto 0.75rem;
+
+    color: rgba(255, 255, 255, 0.78);
+
+    font-size: clamp(0.78rem, 1.5vw, 0.92rem);
+
+    font-weight: 400;
+
+    line-height: 1.7;
+
+    animation:
+        diwaliTextReveal
+        0.8s
+        ease-out
+        1s
+        both;
+
+}
+
+
+/* =========================================================
+   CES MESSAGE
+   ========================================================= */
+
+.diwali-message {
+
+    margin: 0;
+
+    color: #edc477;
+
+    font-size: 0.7rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.07em;
+
+    line-height: 1.6;
+
+    animation:
+        diwaliTextReveal
+        0.8s
+        ease-out
+        1.2s
+        both;
+
+}
+
+
+/* =========================================================
+   MINI DECORATION
+   ========================================================= */
+
+.diwali-decoration {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-top: 1.25rem;
+
+}
+
+
+.diwali-decoration span {
+
+    width: 6px;
+    height: 6px;
+
+    border-radius: 50%;
+
+    background: #eab75d;
+
+    box-shadow:
+        0 0 9px rgba(234, 183, 93, 0.55);
+
+}
+
+
+.diwali-decoration span:nth-child(2),
+.diwali-decoration span:nth-child(4) {
+
+    width: 4px;
+    height: 4px;
+
+    opacity: 0.7;
+
+}
+
+
+.diwali-decoration span:nth-child(3) {
+
+    width: 9px;
+    height: 9px;
+
+}
+
+
+/* =========================================================
+   BOTTOM BRAND
+   ========================================================= */
+
+.diwali-bottom {
+
+    position: absolute;
+
+    z-index: 10;
+
+    bottom: 1.5rem;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    width: 100%;
+
+    padding: 0 1rem;
+
+    color: rgba(255, 255, 255, 0.38);
+
+    font-size: 0.58rem;
+
+    font-weight: 800;
+
+    letter-spacing: 0.17em;
+
+    text-align: center;
+
+}
+
+
+.diwali-dot {
+
+    color: #eabb64;
+
+}
+
+
+/* =========================================================
+   KEYFRAME ANIMATIONS
+   ========================================================= */
+
+@keyframes diwaliFadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes diwaliFadeOut {
+
+    0% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.025);
+        visibility: hidden;
+    }
+
+}
+
+
+@keyframes diwaliContentIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes diwaliLogoReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.96);
+    }
+
+    to {
+        opacity: 0.96;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+@keyframes diwaliTitleReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes diwaliTextReveal {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes diwaliGlowPulse {
+
+    0%, 100% {
+        transform: scale(0.95);
+        opacity: 0.7;
+    }
+
+    50% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+
+}
+
+
+@keyframes rangoliRotate {
+
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+
+}
+
+
+@keyframes diyaFlame {
+
+    0% {
+        transform: rotate(-4deg) scale(0.95);
+    }
+
+    100% {
+        transform: rotate(4deg) scale(1.06);
+    }
+
+}
+
+
+@keyframes diyaAuraPulse {
+
+    0%, 100% {
+        opacity: 0.65;
+        transform: scale(0.92);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+
+}
+
+
+@keyframes mainDiyaFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+}
+
+
+@keyframes sideDiyaFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+
+}
+
+
+@keyframes diwaliParticle {
+
+    0% {
+        opacity: 0;
+        transform: translateY(12px) scale(0.7);
+    }
+
+    25% {
+        opacity: 0.75;
+    }
+
+    50% {
+        opacity: 0.35;
+        transform: translateY(-8px) scale(1);
+    }
+
+    75% {
+        opacity: 0.65;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-25px) scale(0.7);
+    }
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    .diwali-content {
+        width: 94%;
+        padding: 1rem;
+    }
+
+    .diwali-main-diya {
+        transform: scale(0.9);
+        margin-bottom: 0.3rem;
+    }
+
+    .diwali-logo {
+        width: 200px;
+    }
+
+    .diwali-kicker {
+        font-size: 0.56rem;
+        letter-spacing: 0.14em;
+    }
+
+    .diwali-title {
+        font-size: clamp(2.3rem, 10vw, 3.8rem);
+    }
+
+    .diwali-quote {
+        max-width: 430px;
+        font-size: 0.8rem;
+    }
+
+    .diwali-bottom {
+        bottom: 1rem;
+        font-size: 0.5rem;
+        letter-spacing: 0.12em;
+    }
+
+    .side-diya {
+        transform: scale(0.8);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .diwali-content {
+        width: 100%;
+        padding: 0.5rem;
+    }
+
+    .diwali-glow {
+        width: 100vw;
+        height: 100vw;
+    }
+
+    .diwali-rangoli {
+        width: 110vw;
+    }
+
+    .diwali-main-diya {
+        transform: scale(0.78);
+        margin-bottom: -0.5rem;
+    }
+
+    .diwali-logo {
+        width: 170px;
+    }
+
+    .diwali-logo-wrap {
+        margin-bottom: 0.65rem;
+    }
+
+    .diwali-divider {
+        width: 190px;
+        gap: 8px;
+        margin-bottom: 0.7rem;
+    }
+
+    .diwali-kicker {
+        margin-bottom: 0.5rem;
+        font-size: 0.46rem;
+        letter-spacing: 0.08em;
+        white-space: nowrap;
+    }
+
+    .diwali-title {
+        font-size: clamp(2.2rem, 13vw, 3.2rem);
+    }
+
+    .diwali-date {
+        margin: 0.75rem 0 0.6rem;
+        font-size: 0.56rem;
+        letter-spacing: 0.18em;
+    }
+
+    .diwali-quote {
+        max-width: 310px;
+        font-size: 0.72rem;
+        line-height: 1.55;
+    }
+
+    .diwali-message {
+        max-width: 290px;
+        font-size: 0.6rem;
+    }
+
+    .diwali-decoration {
+        margin-top: 0.85rem;
+    }
+
+    .diwali-bottom {
+        bottom: 0.8rem;
+        flex-wrap: wrap;
+        gap: 6px;
+        font-size: 0.44rem;
+        letter-spacing: 0.09em;
+    }
+
+    .side-diya {
+        bottom: 10%;
+        transform: scale(0.55);
+    }
+
+    .side-diya-left {
+        left: -1%;
+    }
+
+    .side-diya-right {
+        right: -1%;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL HEIGHT DEVICES
+   ========================================================= */
+
+@media (max-height: 650px) {
+
+    .diwali-main-diya {
+        transform: scale(0.72);
+        margin-bottom: -1rem;
+    }
+
+    .diwali-logo {
+        width: 145px;
+    }
+
+    .diwali-logo-wrap {
+        margin-bottom: 0.4rem;
+    }
+
+    .diwali-divider {
+        margin-bottom: 0.4rem;
+    }
+
+    .diwali-kicker {
+        margin-bottom: 0.35rem;
+    }
+
+    .diwali-date {
+        margin: 0.5rem 0 0.4rem;
+    }
+
+    .diwali-quote {
+        line-height: 1.4;
+    }
+
+    .diwali-decoration {
+        margin-top: 0.55rem;
+    }
+
+    .diwali-bottom {
+        bottom: 0.45rem;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .diwali-splash,
+    .diwali-content,
+    .diwali-logo,
+    .diwali-title,
+    .diwali-kicker,
+    .diwali-date,
+    .diwali-quote,
+    .diwali-message,
+    .diwali-glow,
+    .diwali-glow-secondary,
+    .diwali-rangoli,
+    .diwali-particles span,
+    .diwali-main-diya,
+    .diya-flame,
+    .diya-aura,
+    .side-diya,
+    .side-flame {
+
+        animation: none !important;
+
+    }
+
+}

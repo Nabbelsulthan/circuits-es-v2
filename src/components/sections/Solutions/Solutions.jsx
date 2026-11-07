@@ -14,6 +14,7 @@ import {
     HiOutlineLightningBolt,
     HiOutlineShieldCheck,
     HiOutlineArrowRight,
+    HiOutlineCode
 } from "react-icons/hi";
 
 
@@ -36,6 +37,14 @@ const solutions = [
             "Intelligent PLC programming and industrial automation solutions that optimize production, improve efficiency and reduce downtime.",
         link: "/solutions/plc",
     },
+    // {
+    //     icon: <HiOutlineCode />,
+    //     title: "IT Solutions",
+    //     description:
+    //         "Modern digital solutions including business and enterprise websites, custom web applications, mobile apps, customer portals, admin dashboards and tailored business software.",
+    //     link: "/solutions/it-solutions",
+    // },
+
 
     {
         icon: <HiOutlineDesktopComputer />,

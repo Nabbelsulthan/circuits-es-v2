@@ -57,12 +57,12 @@ const navItems = [
                 path: "/solutions/plc",
             },
 
-            // {
-            //     icon: "💻",
-            //     title: "IT Solutions",
-            //     subtitle: "Websites • Apps • Custom Software",
-            //     path: "/solutions/it-solutions",
-            // },
+            {
+                icon: "💻",
+                title: "IT Solutions",
+                subtitle: "Websites • Apps • Custom Software",
+                path: "/solutions/it-solutions",
+            },
 
 
 

@@ -17,7 +17,8 @@ import CustomerProjects from "../components/sections/CESConnect/CustomerProjects
 import DispatchStatus from "../components/sections/CESConnect/DispatchStatus";
 import ProjectDocuments from "../components/sections/CESConnect/ProjectDocuments";
 
-// import ITSolutionsPricing from "../components/sections/Solutions/IT Solutions/ITSolutionsPricing";
+import ITSolutionsPricing from "../components/sections/Solutions/ItSolutions/ITSolutionsPricing";
+
 // import MCCPanel from "../components/sections/Products/MCCPanel/MCCPanel";
 
 
@@ -39,10 +40,10 @@ const AppRoutes = () => {
                     element={<PLCAutomation />}
                 />
 
-                {/* <Route
+                <Route
                     path="/solutions/it-solutions"
                     element={<ITSolutionsPricing />}
-                /> */}
+                />
 
                 <Route
                     path="/quote"
